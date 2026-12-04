@@ -7,13 +7,13 @@
   "orientation": "portrait",
   "background_color": "#FCF9F7",
   "theme_color": "#F5D0D8",
+  "description": "Catatan arus kas pribadi & alokasi kantong",
   "icons": [
     {
-      "src": "https://dwifitriclara.github.io/Money-flow/",
-      "sizes": "192x192",
+      "src": "./launchericon-512x512.png",
+      "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
-  ],
-  "description": "Catatan arus kas pribadi &amp; alokasi kantong"
+  ]
 }
