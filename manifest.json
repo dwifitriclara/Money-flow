@@ -1,0 +1,18 @@
+{
+  "name": "Daily Cash Flow — Personal",
+  "short_name": "Money Flow",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FCF9F7",
+  "theme_color": "#F5D0D8",
+  "icons": [
+    {
+      "src": "https://dwifitriclara.github.io/Money-flow/",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
