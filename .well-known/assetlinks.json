@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dwifitriclara.twa",
+        "sha256_cert_fingerprints": ["58:1B:9C:A6:64:9B:26:79:77:0E:A0:21:2B:9A:17:C9:7B:62:9B:76:B0:D3:70:3F:FC:36:B3:3E:8E:F0:C0:0B"]
+      }
+    }]
